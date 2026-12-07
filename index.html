@@ -24,7 +24,7 @@ details{border-top:1px solid var(--bd);padding:10px 12px}summary{cursor:pointer;
 .cp{font-size:13px;padding:4px 10px;border-radius:8px;border:1px solid var(--bd);background:var(--card);color:var(--tx)}
 label.done{display:flex;gap:8px;align-items:center;padding:0 12px 12px;font-size:14px;color:var(--mu)}
 .acc{display:flex;gap:12px;align-items:center;margin:0 12px 12px;padding:10px;border-radius:12px;background:var(--bg)}
-.acc img{width:56px;height:56px;border-radius:50%;object-fit:cover;flex:none}.acc .x{flex:1;min-width:0}
+.acc img{width:72px;height:72px;border-radius:50%;object-fit:cover;flex:none}.acc .x{flex:1;min-width:0}
 .acc .row{display:flex;justify-content:space-between;align-items:center;gap:6px;margin:2px 0}.acc .row span{font-weight:600;word-break:break-all}
 .pb{width:100%;margin-top:6px;padding:8px;border-radius:8px;border:1px solid var(--bd);background:var(--card);color:var(--tx);font-size:14px;font-weight:600}
 .st{font-size:13px;color:var(--mu);padding:0 12px 10px;min-height:0}
@@ -41,7 +41,7 @@ function draw(){const m=document.getElementById('m');m.innerHTML='';D.forEach((d
 m.insertAdjacentHTML('beforeend',`<div class="k"><div class="top"><img loading="lazy" src="${d.c}" alt=""><div>
 <span class="b ${d.st}">${d.st==='neu'?'Neu – noch nicht gepostet':'Wahrscheinlich schon gepostet'}</span>${done?' <span class="b erl">✓ erledigt</span>':''}
 <h2>${esc(d.n)}</h2><div class="u">@${esc(d.user)}</div></div></div>
-<div class="acc"><img src="${d.p}" alt=""><div class="x"><div class="row"><span>${esc(d.name)}</span><button class="cp" data-c="${esc(d.name)}">Kopieren</button></div><div class="row"><span>@${esc(d.user)}</span><button class="cp" data-c="${esc(d.user)}">Kopieren</button></div><button class="pb" data-p="${i}">Profilbild sichern</button></div></div>
+<div class="acc"><img src="${d.p}" alt=""><div class="x"><div class="row"><span>${esc(d.name)}</span><button class="cp" data-c="${esc(d.name)}">Kopieren</button></div><div class="row"><span>@${esc(d.user)}</span><button class="cp" data-c="${esc(d.user)}">Kopieren</button></div><button class="pb" data-p="${i}">⬇ Profilbild herunterladen</button></div></div>
 <div class="acts"><button class="dl" data-l="${i}">Herunterladen</button><button class="sv" data-i="${i}">In Fotos sichern</button></div>
 <div class="st" id="s${i}"></div>
 <label class="done"><input type="checkbox" data-d="${i}" ${done?'checked':''}> gepostet</label>
